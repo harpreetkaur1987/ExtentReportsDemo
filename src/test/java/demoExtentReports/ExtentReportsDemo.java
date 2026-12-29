@@ -22,7 +22,7 @@ public class ExtentReportsDemo
 		
 		event = new ExtentReports();
 		event.attachReporter(reporter);
-		event.setSystemInfo("Tester", "Automation");
+		event.setSystemInfo("Tester ", "Automation");
 	}
 	@Test
 	public void initialDemo()
